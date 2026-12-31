@@ -28,4 +28,4 @@ Independent portfolio projects using public demo apps or synthetic test data.
 
 I like solving problems beyond the UI: understanding why a defect occurs, checking the underlying data and designing useful regression coverage.
 
-**Open to remote QA Engineer roles with a path into test automation.**
+**Open to remote QA Engineer roles combining product testing and test automation.**
