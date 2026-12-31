@@ -16,7 +16,9 @@ Independent portfolio projects using public demo apps or synthetic test data.
 | --- | --- |
 | [Playwright E-commerce UI](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/playwright-ecommerce-ui) | Browser automation for authentication, cart and checkout; Page Object Model, assertions and CI reports |
 | [Product & Orders API](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/python-product-orders-api) | Python/pytest API tests, isolated data, validation, stock and order workflows |
+| [Android Appium QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/mobile-qa-appium) | Native Android UI automation, 8 verified emulator scenarios, pytest and failure diagnostics |
 | [LLM & RAG QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-support-eval) | 18 retrieval and response QA scenarios, regression gates, repeatability reports and optional local Ollama integration |
+| [AI Bug Triage Assistant](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-bug-triage) | Explainable severity, report-quality checks, duplicate retrieval and regression gate |
 | [AI Test Case Generator](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-test-case-generator) | LLM API integration, structured test design, schema validation and mocked API tests |
 
 ## Collaborative QA practice
