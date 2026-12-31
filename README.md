@@ -21,13 +21,15 @@ Independent portfolio projects using public demo apps or synthetic test data.
 
 ## Collaborative QA practice
 
-I also contribute to an instructor-led Python automation project, [aqa_tests_starter](https://github.com/RbBobby/aqa_tests_starter). My merged pull requests show my own contributions to a shared codebase:
+I also contribute to an instructor-led Python automation project, [aqa_tests_starter](https://github.com/JulSid58/aqa_tests_starter) ([upstream](https://github.com/RbBobby/aqa_tests_starter)). My merged pull requests show my own contributions to a shared codebase:
 
 - [API client, service layer, pytest fixtures and Allure steps](https://github.com/RbBobby/aqa_tests_starter/pull/3)
 - [User API tests and negative authentication coverage](https://github.com/RbBobby/aqa_tests_starter/pull/6)
 - [Pydantic models and response validation tests](https://github.com/RbBobby/aqa_tests_starter/pull/7)
 - [Playwright search tests and Selenium Edge support](https://github.com/RbBobby/aqa_tests_starter/pull/11)
 - [Duplicate detection algorithms and expanded Playwright search coverage](https://github.com/RbBobby/aqa_tests_starter/pull/12)
+
+I also maintain a learning fork of the [API & PostgreSQL training lab](https://github.com/JulSid58/api-db-playground) for HTTP, SQL and transaction-testing practice.
 
 ## What I bring to a QA team
 
