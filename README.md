@@ -19,6 +19,16 @@ Independent portfolio projects using public demo apps or synthetic test data.
 | [AI Support Assistant Evaluation](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-support-eval) | Regression checks for grounded answers, uncertainty, privacy and output contracts using synthetic LLM responses |
 | [AI Test Case Generator](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-test-case-generator) | LLM API integration, structured test design, schema validation and mocked API tests |
 
+## Collaborative QA practice
+
+I also contribute to an instructor-led Python automation project, [aqa_tests_starter](https://github.com/RbBobby/aqa_tests_starter). My merged pull requests show my own contributions to a shared codebase:
+
+- [API client, service layer, pytest fixtures and Allure steps](https://github.com/RbBobby/aqa_tests_starter/pull/3)
+- [User API tests and negative authentication coverage](https://github.com/RbBobby/aqa_tests_starter/pull/6)
+- [Pydantic models and response validation tests](https://github.com/RbBobby/aqa_tests_starter/pull/7)
+- [Playwright search tests and Selenium Edge support](https://github.com/RbBobby/aqa_tests_starter/pull/11)
+- [Duplicate detection algorithms and expanded Playwright search coverage](https://github.com/RbBobby/aqa_tests_starter/pull/12)
+
 ## What I bring to a QA team
 
 - **Product quality:** functional, exploratory, integration, regression and end-to-end testing; test planning and clear, reproducible bug reports.
