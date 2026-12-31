@@ -1,24 +1,31 @@
-# Hi, I'm Julia Sidorova
+# Hi, I'm Julia Sidorova 👋
 
-**QA Engineer | Web, Mobile & API Testing | Playwright | Python & pytest | SQL**
+**QA Engineer | Web, Mobile, Desktop & API | Test Automation**
 
-I have 3+ years of experience in software testing, with a focus on manual, API and backend testing. I'm building my automation skills through hands-on projects in JavaScript and Python.
+I have 3+ years of commercial software testing experience. I own end-to-end QA across web, mobile and desktop products, investigate issues across the UI, API and database layers, and turn regression scenarios into repeatable automated tests.
 
-## What I work with
+My focus is practical, risk-based quality engineering. I'm growing my automation skills in Python and JavaScript, with hands-on projects covering UI, API and AI-powered products.
 
-- **Testing:** functional, regression, exploratory, integration and end-to-end testing
-- **API & backend:** Postman, Swagger, REST APIs, SQL / PostgreSQL, logs and Linux
-- **Automation:** Playwright (JavaScript), Python, pytest, Selenium
-- **Performance:** k6
-- **Tools:** Git, GitHub, Jira, Charles, ADB
+[**Explore my QA portfolio →**](https://github.com/JulSid58/qa-automation-portfolio) · [LinkedIn](https://www.linkedin.com/in/julia-sidorova-b30059249/) · [CI runs](https://github.com/JulSid58/qa-automation-portfolio/actions)
 
-## Portfolio
+## Selected projects
 
-**[QA Automation Portfolio](https://github.com/JulSid58/qa-automation-portfolio)** — my main collection of practical QA projects.
+Independent portfolio projects using public demo apps or synthetic test data.
 
-- Playwright UI and API tests
-- Python and pytest API testing examples
-- Selenium UI testing practice
-- Postman collections and test documentation
+| Project | What it demonstrates |
+| --- | --- |
+| [Playwright E-commerce UI](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/playwright-ecommerce-ui) | Browser automation for authentication, cart and checkout; Page Object Model, assertions and CI reports |
+| [Product & Orders API](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/python-product-orders-api) | Python/pytest API tests, isolated data, validation, stock and order workflows |
+| [AI Support Assistant Evaluation](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-support-eval) | Regression checks for grounded answers, uncertainty, privacy and output contracts using synthetic LLM responses |
+| [AI Test Case Generator](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-test-case-generator) | LLM API integration, structured test design, schema validation and mocked API tests |
 
-[Playwright tests](https://github.com/JulSid58/qa-playwright-tests) · [Postman API tests](https://github.com/JulSid58/qa-api-postman)
+## What I bring to a QA team
+
+- **Product quality:** functional, exploratory, integration, regression and end-to-end testing; test planning and clear, reproducible bug reports.
+- **API and backend:** REST APIs, Postman, Swagger, SQL/PostgreSQL, Linux, logs and network debugging.
+- **Cross-platform testing:** web, Android, iOS, macOS and Windows; DevTools, Charles, ADB and Logcat.
+- **Automation:** Playwright, JavaScript, Python, pytest and Selenium; Git, GitHub Actions and k6.
+
+I like solving problems beyond the UI: understanding why a defect occurs, checking the underlying data and designing useful regression coverage.
+
+**Open to remote QA Engineer roles with a path into test automation.**
