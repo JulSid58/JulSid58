@@ -4,9 +4,15 @@
 
 I have 3+ years of commercial software testing experience. I own end-to-end QA across web, mobile and desktop products, investigate issues across the UI, API and database layers, and turn regression scenarios into repeatable automated tests.
 
-My focus is practical, risk-based quality engineering. I'm growing my automation skills in Python and JavaScript, with hands-on projects covering UI, API and AI-powered products.
+My focus is practical, risk-based quality engineering. I'm growing my automation skills in Python and JavaScript, with hands-on portfolio projects covering browser UI, APIs, mobile automation and AI response evaluation.
 
 [**Explore my QA portfolio →**](https://github.com/JulSid58/qa-automation-portfolio) · [LinkedIn](https://www.linkedin.com/in/julia-sidorova-b30059249/) · [CI runs](https://github.com/JulSid58/qa-automation-portfolio/actions)
+
+## Start here (60 seconds)
+
+- [Checkout API defect case study](https://github.com/JulSid58/qa-automation-portfolio/blob/main/weekly-projects/python-product-orders-api/QA_CASE_STUDY.md): a demo checkout accepted 9 requested units with only 8 in stock. The regression now checks API responses, inventory and persisted SQL state, not just a successful response.
+- [Verification snapshot](https://github.com/JulSid58/qa-automation-portfolio/blob/main/docs/REVIEWER_EVIDENCE.md): dated results from six CI workflows, test counts, original runs and clear demo/synthetic limitations. Includes 8 actual Android emulator scenarios, separate from 8 host contract checks.
+- [9 merged upstream pull requests](https://github.com/RbBobby/aqa_tests_starter/pulls?q=is%3Apr+is%3Amerged+author%3AJulSid58): examples of collaboration, review and implementation in a shared learning project.
 
 ## Selected projects
 
@@ -14,20 +20,22 @@ Independent portfolio projects using public demo apps or synthetic test data.
 
 | Project | What it demonstrates |
 | --- | --- |
+| [Checkout API + SQL](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/python-product-orders-api) | Risk-based checkout defect, HTTP/SQL reconciliation, rollback, duplicate lines and inventory concurrency |
 | [Playwright E-commerce UI](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/playwright-ecommerce-ui) | Browser automation for authentication, cart and checkout; Page Object Model, assertions and CI reports |
-| [Product & Orders API](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/python-product-orders-api) | Python/pytest API tests, isolated data, validation, stock and order workflows |
 | [Android Appium QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/mobile-qa-appium) | Native Android UI automation, 8 verified emulator scenarios, pytest and failure diagnostics |
-| [LLM & RAG QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-support-eval) | 18 retrieval and response QA scenarios, regression gates, repeatability reports and optional local Ollama integration |
-| [AI Bug Triage Assistant](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-bug-triage) | Explainable severity, report-quality checks, duplicate retrieval and regression gate |
+| [LLM & RAG QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-support-eval) | 18 retrieval and response QA scenarios, synthetic fixture regression gates, repeatability and optional local Ollama integration |
+| [AI Bug Triage Assistant](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-bug-triage) | Explainable severity, report-quality checks, duplicate retrieval and regression gate on synthetic cases |
 | [AI Test Case Generator](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-test-case-generator) | LLM API integration, structured test design, schema validation and mocked API tests |
 
 ## Collaborative QA practice
 
-I also contribute to an instructor-led Python automation project, [aqa_tests_starter](https://github.com/JulSid58/aqa_tests_starter) ([upstream](https://github.com/RbBobby/aqa_tests_starter)). My merged pull requests show my own contributions to a shared codebase:
+I also contribute to an instructor-led Python automation project, [aqa_tests_starter](https://github.com/JulSid58/aqa_tests_starter) ([upstream](https://github.com/RbBobby/aqa_tests_starter)). All nine merged pull requests below were authored by me in the upstream course codebase:
 
-- [API client, service layer, pytest fixtures and Allure steps](https://github.com/RbBobby/aqa_tests_starter/pull/3)
+- API services and product tests [#2](https://github.com/RbBobby/aqa_tests_starter/pull/2), [#3](https://github.com/RbBobby/aqa_tests_starter/pull/3)
 - [User API tests and negative authentication coverage](https://github.com/RbBobby/aqa_tests_starter/pull/6)
 - [Pydantic models and response validation tests](https://github.com/RbBobby/aqa_tests_starter/pull/7)
+- GitHub CI workflow additions and improvements [#8](https://github.com/RbBobby/aqa_tests_starter/pull/8), [#9](https://github.com/RbBobby/aqa_tests_starter/pull/9)
+- [GitLab CI and Selenium UI testing](https://github.com/RbBobby/aqa_tests_starter/pull/10)
 - [Playwright search tests and Selenium Edge support](https://github.com/RbBobby/aqa_tests_starter/pull/11)
 - [Duplicate detection algorithms and expanded Playwright search coverage](https://github.com/RbBobby/aqa_tests_starter/pull/12)
 
