@@ -11,7 +11,8 @@ My focus is practical, risk-based quality engineering. I'm growing my automation
 ## Start here (60 seconds)
 
 - [Checkout API defect case study](https://github.com/JulSid58/qa-automation-portfolio/blob/main/weekly-projects/python-product-orders-api/QA_CASE_STUDY.md): a demo checkout accepted 9 requested units with only 8 in stock. The regression now checks API responses, inventory and persisted SQL state, not just a successful response.
-- [Verification snapshot](https://github.com/JulSid58/qa-automation-portfolio/blob/main/docs/REVIEWER_EVIDENCE.md): dated results from six CI workflows, test counts, original runs and clear demo/synthetic limitations. Includes 8 actual Android emulator scenarios, separate from 8 host contract checks.
+- [Payment reconciliation case study](https://github.com/JulSid58/qa-automation-portfolio/blob/main/weekly-projects/payment-reconciliation-lab/QA_CASE_STUDY.md): 22 verified synthetic HTTP + SQL checks for duplicate and late callbacks, amounts and currencies, subscription activation/reversal and transactional rollback.
+- [Verification snapshot](https://github.com/JulSid58/qa-automation-portfolio/blob/main/docs/REVIEWER_EVIDENCE.md): dated results from seven CI workflows, test counts, original runs and clear demo/synthetic limitations. Includes 8 actual Android emulator scenarios, separate from 8 host contract checks.
 - [9 merged upstream pull requests](https://github.com/RbBobby/aqa_tests_starter/pulls?q=is%3Apr+is%3Amerged+author%3AJulSid58): examples of collaboration, review and implementation in a shared learning project.
 
 ## Selected projects
@@ -21,6 +22,7 @@ Independent portfolio projects using public demo apps or synthetic test data.
 | Project | What it demonstrates |
 | --- | --- |
 | [Checkout API + SQL](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/python-product-orders-api) | Risk-based checkout defect, HTTP/SQL reconciliation, rollback, duplicate lines and inventory concurrency |
+| [Payment reconciliation QA lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/payment-reconciliation-lab) | Signed synthetic callback validation, failure/reversal and idempotency, exact money handling, independent persisted-state checks |
 | [Playwright E-commerce UI](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/playwright-ecommerce-ui) | Browser automation for authentication, cart and checkout; Page Object Model, assertions and CI reports |
 | [Android Appium QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/mobile-qa-appium) | Native Android UI automation, 8 verified emulator scenarios, pytest and failure diagnostics |
 | [LLM & RAG QA Lab](https://github.com/JulSid58/qa-automation-portfolio/tree/main/weekly-projects/ai-support-eval) | 18 retrieval and response QA scenarios, synthetic fixture regression gates, repeatability and optional local Ollama integration |
